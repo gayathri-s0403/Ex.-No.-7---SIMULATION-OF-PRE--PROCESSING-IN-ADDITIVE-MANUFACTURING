@@ -47,7 +47,7 @@
 ![Screenshot (113)](https://github.com/user-attachments/assets/a72fdab0-1e7f-49f1-a10f-c192781bf78b)
 
 
-### Name:Raha GAYATHRI S
+### Name: GAYATHRI S
 ### Register Number:212224230073
 
 ## Result: 
